@@ -1,0 +1,33 @@
+{
+  "command": [
+    "dotnet",
+    "bin/Debug/net8.0/App.dll"
+  ],
+  "expected": {
+    "checked_count": 3,
+    "outside_tolerance": 1,
+    "survey": [
+      {
+        "id": "C-01",
+        "drop_m": 0.5,
+        "calculated_slope_percent": 2,
+        "difference_percentage_points": 0.1,
+        "within_tolerance": true
+      },
+      {
+        "id": "C-02",
+        "drop_m": 0.3,
+        "calculated_slope_percent": 1.5,
+        "difference_percentage_points": -0.4,
+        "within_tolerance": false
+      },
+      {
+        "id": "C-03",
+        "drop_m": -0.2,
+        "calculated_slope_percent": -2,
+        "difference_percentage_points": 0,
+        "within_tolerance": true
+      }
+    ]
+  }
+}

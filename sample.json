@@ -1,0 +1,26 @@
+{
+  "tolerance_percentage_points": 0.15,
+  "survey": [
+    {
+      "id": "C-01",
+      "run_m": 25,
+      "inlet_m": 101.5,
+      "outlet_m": 101,
+      "recorded_slope_percent": 1.9
+    },
+    {
+      "id": "C-02",
+      "run_m": 20,
+      "inlet_m": 82.2,
+      "outlet_m": 81.9,
+      "recorded_slope_percent": 1.9
+    },
+    {
+      "id": "C-03",
+      "run_m": 10,
+      "inlet_m": 12,
+      "outlet_m": 12.2,
+      "recorded_slope_percent": -2
+    }
+  ]
+}
